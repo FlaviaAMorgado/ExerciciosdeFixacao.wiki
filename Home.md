@@ -1,0 +1,12 @@
+Relatório dos exercícios de fixação de PAM
+
+Primeira Activity: 
+![image](https://github.com/FlaviaAMorgado/Teste/assets/127445372/bfd24f54-2720-46cb-95d3-3086ef3ff1e8)
+
+Essa activity contém o texto e  os dois botões que vão direcionar para as outras telas. 
+   ° Primeiramente adicionamos o elemnto "Textview" mudamos seu id 
+   ° Após isso fomos até o arquivo de Strings e adicionamos o texto que é mostrado e mudamos o text nas propiedades.
+   ° E então adicionamos o elemento "Button" e mudamos seus Ids 
+   ° Depois fomos até o arquivo de Strings e adicionamos os textos delas lá 
+   ° E então fomos para o arquivo java onde programamos os botões. 
+** adicionar a img do cód qd estiver pronto **
