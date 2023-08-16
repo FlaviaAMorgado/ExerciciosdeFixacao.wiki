@@ -11,3 +11,6 @@ Activity do exercício 6:
    ° Após isso fui até o arquivo de Strings e adicionamos o texto que é mostrado e mudamos o text nas propiedades.
 
 *Código* 
+![image](https://github.com/FlaviaAMorgado/ExerciciosdeFixacao/assets/127445372/60527635-9f29-43ef-8178-33f3d00f9ecb)
+Nesse código nós estamos declarando os objetos e as variaveis.
+
