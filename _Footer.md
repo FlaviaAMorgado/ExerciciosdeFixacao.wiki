@@ -1,6 +1,6 @@
 Activity do exercício 3:
 
-![exercicio3](blob:https://web.whatsapp.com/e0852853-1d7c-4124-a328-853359537d32)
+![exercicio3](https://github.com/FlaviaAMorgado/ExerciciosdeFixacao/assets/127424225/225319c9-a1b3-4f01-8648-bb238c824ef1)
 
 - Essa Activity contém texto, EditText do tipo Number, e o CheckBox como botão principal. 
 - Primeiramente foi adicionado o elemento "TextView" e foi mudado seu id. Logo, foi alterado o seu nome no arquivo de Strings. 
@@ -10,6 +10,6 @@ Activity do exercício 3:
 
 Código da verificação:
 
-![codexercicio3](blob:https://web.whatsapp.com/f037768f-7b87-4176-8987-68f4909c821a)
-![codex3](blob:https://web.whatsapp.com/084b2bbe-186e-4d9f-ba95-7f6dbe2bf84c)
-![codexer3](blob:https://web.whatsapp.com/4f167b51-aac2-40c8-a2f7-d12b688fe818)
+![cod3pt1](https://github.com/FlaviaAMorgado/ExerciciosdeFixacao/assets/127424225/30ddeec7-e6d4-46cc-a441-2973f5b8b165)
+![cod3pt2](https://github.com/FlaviaAMorgado/ExerciciosdeFixacao/assets/127424225/92a43df0-bc25-49d1-aecb-8760e9c9f6dd)
+![cod3pt3](https://github.com/FlaviaAMorgado/ExerciciosdeFixacao/assets/127424225/800c6ec9-3fd6-4d2d-9f83-6132b4928ee1)
