@@ -1,5 +1,5 @@
 Activity do exercício 6:
-![image](https://github.com/FlaviaAMorgado/Teste/assets/127445372/c5264378-d893-443c-9235-bb29c870213f)
+![exercicio6](https://github.com/FlaviaAMorgado/ExerciciosdeFixacao/assets/127424225/55be2a7b-7634-4846-8178-118ae16cad5f)
 
  Nessa activity contém texto, 3 RadioButtons, 2 caixas de texto e 1 botão.
    ° Primeiramente adicionamos o elemento "TextView" e mudamos seu id 
