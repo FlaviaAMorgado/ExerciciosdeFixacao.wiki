@@ -1,7 +1,7 @@
 Relatório dos exercícios de fixação de PAM
 
 Primeira Activity: 
-![image](https://github.com/FlaviaAMorgado/Teste/assets/127445372/bfd24f54-2720-46cb-95d3-3086ef3ff1e8)
+![mainactivity](https://github.com/FlaviaAMorgado/ExerciciosdeFixacao/assets/127424225/37071c91-ae45-4916-9b86-9518f0e45c8c)
 
 Essa activity contém o texto e  os dois botões que vão direcionar para as outras telas. 
    ° Primeiramente adicionamos o elemnto "Textview" mudamos seu id 
